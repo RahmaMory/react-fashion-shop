@@ -1,0 +1,58 @@
+.category-card {
+  display: block;
+}
+
+/* الصورة */
+.category-img {
+  transition: transform 0.4s ease;
+}
+
+/* الخلفية المعتمة */
+.category-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* Hover effects */
+.category-card:hover .category-img {
+  transform: scale(1.08);
+}
+
+.category-card:hover .category-overlay {
+  opacity: 1;
+}
+.section-title {
+  position: relative;
+  display: inline-block;
+  padding: 0 20px;
+}
+
+
+
+.section-title::before,
+.section-title::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  height: 2px;
+  background-color: #302d2d;
+  width: 40vw;   /* يعتمد على عرض الشاشة */
+}
+
+.section-title::before {
+  left: calc(-40vw - 20px);
+}
+
+.section-title::after {
+  right: calc(-40vw - 20px);
+}
+
+@media (max-width: 768px) {
+  .section-title::before,
+  .section-title::after {
+    display: none;
+  }
+}

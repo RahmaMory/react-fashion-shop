@@ -1,0 +1,57 @@
+.product-img {
+  height: 300px;        /* 👈 صغرنا الطول */
+  width: 100%;
+  object-fit: cover;
+}
+
+.hover-img {
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+.product-card:hover .hover-img {
+  opacity: 1;
+}
+
+.product-actions {
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.product-card:hover .product-actions {
+  opacity: 1;
+}
+
+/* Sizes */
+.sizes-hover {
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.product-card:hover .sizes-hover {
+  opacity: 1;
+}
+
+.size-circle {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.size-circle.active {
+  background: black;
+  color: white;
+  border-color: black;
+}
+
+.badge {
+    z-index: 10;
+  font-size: 12px;
+  padding: 6px 10px;
+}

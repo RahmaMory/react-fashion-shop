@@ -1,0 +1,87 @@
+.product-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.img-box {
+  position: relative;
+  overflow: hidden;
+}
+
+.img-box img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+/* Badge */
+.badge-custom {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #fff;
+  border-radius: 20px;
+  z-index: 2;
+}
+
+.badge-custom.new {
+  background: #198754;
+}
+
+.badge-custom.sale {
+  background: #dc3545;
+}
+
+.badge-custom.best {
+  background: #000;
+}
+
+/* Icons */
+.icon-box {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transition: 0.3s ease;
+  z-index: 2;
+}
+
+.product-card:hover .icon-box {
+  opacity: 1;
+}
+
+.icon-btn {
+  background: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.icon-btn:hover {
+  background: #dc3545;
+  color: #fff;
+}
+
+.product-img {
+  width: 100%;
+  height: 270px;      /* عدّليها على مزاجك */
+  object-fit: cover; /* يملأ الكارد من غير تشويه */
+}

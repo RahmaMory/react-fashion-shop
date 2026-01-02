@@ -1,0 +1,85 @@
+/* ========== DROPDOWN HOVER ========== */
+
+/* فتح dropdown الأساسي بالهوفر */
+.navbar .dropdown:hover > .dropdown-menu {
+  display: block;
+  margin-top: 0;
+}
+
+/* Nested dropdown */
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-left: 0.15rem;
+  display: none;
+}
+
+.dropdown-submenu:hover > .dropdown-menu {
+  display: block;
+}
+
+/* ========== TEXT HOVER MOVE + COLOR ========== */
+
+.text-danger-hover {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.text-danger-hover:hover {
+  color: var(--bs-danger);
+  transform: translateX(8px);
+  background-color: transparent;
+}
+
+/* ========== UNDERLINE (MENU ONLY) ========== */
+
+/* نجهز اللينك */
+.navbar-nav:not(.nav-icons) > .nav-item > .nav-link {
+  position: relative;
+  padding-bottom: 6px;
+}
+
+/* الخط (before بدل after) */
+.navbar-nav:not(.nav-icons) > .nav-item > .nav-link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--bs-danger);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+/* hover */
+.navbar-nav:not(.nav-icons) > .nav-item > .nav-link:hover::before {
+  transform: scaleX(1);
+}
+
+/* focus + active */
+.navbar-nav:not(.nav-icons) > .nav-item > .nav-link:focus::before,
+.navbar-nav:not(.nav-icons) > .nav-item > .nav-link.active::before {
+  transform: scaleX(1);
+}
+
+/* ========== ICONS (NO UNDERLINE) ========== */
+
+.nav-icons .nav-link {
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-icons .nav-link:hover {
+  color: var(--bs-danger );
+  transform: translateY(-2px);
+}
+
+.navbar-brand {
+    color: white !important;
+}
+.navbar-expand-lg .navbar-nav .nav-link{ color: white !important; }
+
